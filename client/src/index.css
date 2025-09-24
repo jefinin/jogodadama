@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(320, 100%, 98%);
+  --foreground: hsl(340, 20%, 25%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(340, 20%, 25%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(340, 20%, 25%);
+  --primary: hsl(330, 100%, 71%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 100%, 90%);
+  --secondary-foreground: hsl(210, 100%, 30%);
+  --muted: hsl(320, 50%, 95%);
+  --muted-foreground: hsl(340, 20%, 55%);
+  --accent: hsl(200, 100%, 75%);
+  --accent-foreground: hsl(200, 100%, 20%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(320, 30%, 85%);
+  --input: hsl(320, 50%, 97%);
+  --ring: hsl(330, 100%, 71%);
+  --chart-1: hsl(330, 100%, 71%);
+  --chart-2: hsl(200, 100%, 75%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(320, 50%, 95%);
+  --sidebar-foreground: hsl(340, 20%, 25%);
+  --sidebar-primary: hsl(330, 100%, 71%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(200, 100%, 75%);
+  --sidebar-accent-foreground: hsl(200, 100%, 20%);
+  --sidebar-border: hsl(320, 30%, 85%);
+  --sidebar-ring: hsl(330, 100%, 71%);
+  --font-sans: 'Comic Neue', 'Comic Sans MS', cursive, system-ui;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00), 0px 1px 2px -1px hsl(330, 100%, 71%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00), 0px 1px 2px -1px hsl(330, 100%, 71%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00), 0px 2px 4px -1px hsl(330, 100%, 71%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00), 0px 4px 6px -1px hsl(330, 100%, 71%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00), 0px 8px 10px -1px hsl(330, 100%, 71%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(330, 100%, 71%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(320, 20%, 8%);
+  --foreground: hsl(320, 50%, 90%);
+  --card: hsl(320, 20%, 12%);
+  --card-foreground: hsl(320, 50%, 90%);
+  --popover: hsl(320, 20%, 8%);
+  --popover-foreground: hsl(320, 50%, 90%);
+  --primary: hsl(330, 100%, 71%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 60%, 20%);
+  --secondary-foreground: hsl(210, 100%, 90%);
+  --muted: hsl(320, 20%, 15%);
+  --muted-foreground: hsl(320, 20%, 65%);
+  --accent: hsl(200, 100%, 75%);
+  --accent-foreground: hsl(200, 100%, 20%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(320, 20%, 20%);
+  --input: hsl(320, 20%, 18%);
+  --ring: hsl(330, 100%, 71%);
+  --chart-1: hsl(330, 100%, 71%);
+  --chart-2: hsl(200, 100%, 75%);
+  --chart-3: hsl(42.0290, 92.8251%, 56.2745%);
+  --chart-4: hsl(147.1429, 78.5047%, 41.9608%);
+  --chart-5: hsl(341.4894, 75.2000%, 50.9804%);
+  --sidebar: hsl(320, 20%, 12%);
+  --sidebar-foreground: hsl(320, 50%, 90%);
+  --sidebar-primary: hsl(330, 100%, 71%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(200, 100%, 75%);
+  --sidebar-accent-foreground: hsl(200, 100%, 20%);
+  --sidebar-border: hsl(320, 20%, 20%);
+  --sidebar-ring: hsl(330, 100%, 71%);
+  --font-sans: 'Comic Neue', 'Comic Sans MS', cursive, system-ui;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground min-h-screen;
+    background: linear-gradient(135deg, hsl(320, 100%, 98%) 0%, hsl(320, 50%, 95%) 50%, hsl(200, 100%, 95%) 100%);
+  }
+}
+
+@layer components {
+  .game-board {
+    @apply grid grid-cols-8 grid-rows-8 gap-0.5 bg-foreground rounded-lg p-2 shadow-2xl;
+  }
+
+  .board-square {
+    @apply aspect-square flex items-center justify-center rounded-lg relative cursor-pointer transition-all duration-200 text-2xl sm:text-3xl md:text-4xl;
+  }
+
+  .board-square:hover {
+    @apply scale-105;
+  }
+
+  .board-square.light {
+    @apply bg-card;
+  }
+
+  .board-square.dark {
+    @apply bg-primary;
+  }
+
+  .board-square.selected {
+    @apply bg-yellow-300 animate-pulse;
+  }
+
+  .board-square.valid-move {
+    @apply bg-green-300;
+  }
+
+  .piece {
+    @apply transition-all duration-300;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+  }
+
+  .piece:hover {
+    @apply scale-110;
+  }
+
+  .game-card {
+    @apply bg-card rounded-lg p-6 shadow-lg border-2 border-border;
+  }
+
+  .cute-button {
+    @apply bg-primary text-primary-foreground border-none rounded-lg px-6 py-3 font-semibold cursor-pointer transition-all duration-200 shadow-lg hover:shadow-xl hover:-translate-y-0.5;
+  }
+
+  .cute-button.secondary {
+    @apply bg-secondary text-secondary-foreground;
+  }
+
+  @keyframes bounce {
+    0%, 20%, 53%, 80%, 100% { 
+      transform: translate3d(0,0,0); 
+    }
+    40%, 43% { 
+      transform: translate3d(0, -10px, 0); 
+    }
+    70% { 
+      transform: translate3d(0, -5px, 0); 
+    }
+    90% { 
+      transform: translate3d(0, -2px, 0); 
+    }
+  }
+
+  .winner-animation {
+    animation: bounce 2s ease infinite;
+  }
+}
+
+@media (max-width: 640px) {
+  .game-board {
+    max-width: 90vw;
+    max-height: 90vw;
+  }
+  
+  .board-square {
+    @apply text-lg;
+    min-height: 10vw;
+  }
+}
